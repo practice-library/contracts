@@ -5,6 +5,14 @@
       "sha256": "49249db07c25228412d64abc5cb64614155b8bebbacae172409c33ef8b35346e"
     },
     {
+      "path": ".github/ISSUE_TEMPLATE/bug.md",
+      "sha256": "c16f18b122414150b9c8dd47f8552e5470b629271dc6174da4115efa79f02837"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/change.md",
+      "sha256": "08c704aa87a2919697616779a03cc6245afb4ccdd2fea7d5d70665f801c371da"
+    },
+    {
       "path": ".github/denylist.json",
       "sha256": "8eb30a4f9d19075c0c5e7ba8036a4876af5bfd74718b00cf89d34e3b5c005e96"
     },
@@ -13,12 +21,16 @@
       "sha256": "c6c9fcf02b216a47be24964b67cf8bde779cc853caf2a5508efce092ebc257a6"
     },
     {
+      "path": ".github/pull_request_template.md",
+      "sha256": "620cd278bb3d06b7c729f75accdce62a1671b874656762eee8dde4a1e59cd448"
+    },
+    {
       "path": ".github/required-checks.json",
       "sha256": "e0ea4a9651fad24b1f522abab83348c67609878691351c132a811f1888402c64"
     },
     {
       "path": ".github/workflows/gate.yml",
-      "sha256": "992c553d48993102a13af775bcc1f9044c13629bdf69b034a2792899e49a8b9c"
+      "sha256": "fff290dea70ff5295ddc4b2fcb8c1654e04ad6a8ac0d24d1bf72279c0cb6f6fd"
     },
     {
       "path": "AGENTS.md",
