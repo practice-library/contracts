@@ -1,0 +1,31 @@
+name: codeql
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+  push:
+    branches: [main]
+permissions: {}
+jobs:
+  analyze:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30 # HARDCODED: job bound set by the workflow author, no paper or repository source; issue practice-library/contracts#21
+    permissions:
+      contents: read
+      security-events: write
+    env:
+      # E16 source: gate.yml env of job go; paper PUBFRONT-REL-1 v1b section 4 (GOTOOLCHAIN=local, GOWORK=off)
+      GOTOOLCHAIN: local
+      GOWORK: "off"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1, E16 source: paper PUBFRONT-REL-1 v1b section 2(a)
+        with:
+          persist-credentials: false
+      - uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e # v7.0.0, E16 source: the pin gate.yml line 74 already holds, not a paper 2(a) literal
+        with:
+          go-version-file: go.mod
+          cache: false
+      - uses: github/codeql-action/init@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5, E16 source: paper PUBFRONT-REL-1 v1b section 2(a)
+        with:
+          languages: go
+          build-mode: autobuild # E16 source: codeql-action init's own input for a Go build, not a paper literal
+      - uses: github/codeql-action/analyze@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5, E16 source: paper PUBFRONT-REL-1 v1b section 2(a)
