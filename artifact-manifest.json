@@ -9,16 +9,24 @@
       "sha256": "8eb30a4f9d19075c0c5e7ba8036a4876af5bfd74718b00cf89d34e3b5c005e96"
     },
     {
+      "path": ".github/dependabot.yml",
+      "sha256": "c6c9fcf02b216a47be24964b67cf8bde779cc853caf2a5508efce092ebc257a6"
+    },
+    {
       "path": ".github/required-checks.json",
-      "sha256": "fd94a73da7333f22a2fda067dfd17c5c31f23c606cc9d7f9864e9c76c381a483"
+      "sha256": "e0ea4a9651fad24b1f522abab83348c67609878691351c132a811f1888402c64"
     },
     {
       "path": ".github/workflows/gate.yml",
-      "sha256": "6851b65b0ce4eb4d73d7b78e194a2f3c9cf232d0487d1006c57cec08597133a3"
+      "sha256": "992c553d48993102a13af775bcc1f9044c13629bdf69b034a2792899e49a8b9c"
     },
     {
       "path": "AGENTS.md",
       "sha256": "af1fe599d2d02dd1608a3e9f6b6c57be38ecae8f455e09e6468e26fa0e3a3039"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "d155a70fb4338c2ef0fcdb43d88e22c320163176c5f6871a481bfd310f78349a"
     },
     {
       "path": "LICENSE",
@@ -30,15 +38,15 @@
     },
     {
       "path": "go.mod",
-      "sha256": "70cc16c5a72645a9bc674c5d4e36bdeaf81dbddb205f01f35ed5ab54924e6e1d"
+      "sha256": "c8dcae66570f8cafdf212c5e9afca832427eedd736f3e6ccc5e743a7af4edd6d"
     },
     {
       "path": "go.sum",
-      "sha256": "190d9eb7b0bf958a72cdfa38e70887ba644442b0389537f21fcf5eff3daf325f"
+      "sha256": "d88e1b1daf9d633f71f4600ade3ec1e87b1b971bc9d66076be055a74efcd018a"
     },
     {
       "path": "inventory.json",
-      "sha256": "2990d77de59f1c751706b129a8b0880938b528fa94c83810b5379e0c0959b2d3"
+      "sha256": "66489b25187d5c80bbb6e91451dc66d6ce022e2819397ae5265f8923b601542d"
     },
     {
       "path": "pieces/contract-commons-at-report/README.md",
@@ -277,6 +285,10 @@
       "sha256": "a7925ad1f99fcaca302674fc84256c6bb09d5806ce5f9ca6f8d49e809d41c1ff"
     },
     {
+      "path": "pieces/contract-commons-at-report/check.json",
+      "sha256": "7784542304b00c66385dd139ee110db8ab976f083bcfb30b58662b6c6dbd0e81"
+    },
+    {
       "path": "pieces/contract-commons-at-report/piece.json",
       "sha256": "6b0a9ca92444c4fccb25478c12825ef8c909e13dea6d5ea04f80f2542dd3f8d2"
     },
@@ -449,6 +461,10 @@
       "sha256": "7924454f211a90dc6565058fd1080abf2038d6c436821eb7215b43c2cd2181e2"
     },
     {
+      "path": "pieces/contract-commons-piece/check.json",
+      "sha256": "0b21a3655bb684538217c84d5f4cabcd89728d5650bce327357fe9008bf9bb98"
+    },
+    {
       "path": "pieces/contract-commons-piece/piece.json",
       "sha256": "6b0a9ca92444c4fccb25478c12825ef8c909e13dea6d5ea04f80f2542dd3f8d2"
     },
@@ -466,7 +482,7 @@
     },
     {
       "path": "pieces/lib-at-core/piece.json",
-      "sha256": "325cac23d958483fc70742c4acf70e8f09ae1ec61e247e406b75e9e3a5dc64ff"
+      "sha256": "b380d777700b75f340a566d0a32f44358dedbb375350e11cb7b09818fcf0907d"
     },
     {
       "path": "pieces/lib-at-core/src/args.go",
