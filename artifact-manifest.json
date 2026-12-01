@@ -29,8 +29,16 @@
       "sha256": "e0ea4a9651fad24b1f522abab83348c67609878691351c132a811f1888402c64"
     },
     {
+      "path": ".github/workflows/codeql.yml",
+      "sha256": "36f6c93d046f49f9f903078badc11c7a711a8fade42cf73655390d9e6e009b76"
+    },
+    {
       "path": ".github/workflows/gate.yml",
       "sha256": "b30d778b6e4c7b68af0a1423a48ad705272aaa441faaea4ccbd31a12a3b3b70a"
+    },
+    {
+      "path": ".github/workflows/release.yml",
+      "sha256": "05582716ff0c710fef21226ff8ef32c1f48fcd56da8ecf70d1de67ab847593d0"
     },
     {
       "path": "AGENTS.md",
@@ -503,6 +511,10 @@
     {
       "path": "pieces/lib-at-core/src/args.go",
       "sha256": "72c2b759d8fd0031c747b89ae6e3772f8c3766dc8db09d7ddf65d20e79f077e8"
+    },
+    {
+      "path": "pieces/lib-at-core/src/args_fuzz_test.go",
+      "sha256": "34cfbce12b9e929efcb8609ab097c684942f209406bc252b69b0f520f0858007"
     },
     {
       "path": "pieces/lib-at-core/src/args_test.go",
