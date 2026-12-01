@@ -12,7 +12,7 @@ func FuzzParse(f *testing.F) {
 	f.Add("--nope")
 	f.Add("stray --commit zz")
 	f.Fuzz(func(t *testing.T, s string) {
-		// E16 source: commitRe in args.go (the commit pattern Parse itself enforces; paper PUBFRONT-REL-1 v1b section 4)
+		// E16 source: commitRe in args.go line 19 (the commit pattern Parse itself enforces)
 		got, err := Parse(strings.Fields(s))
 		if err == nil && got.Commit != "" && !commitRe.MatchString(got.Commit) {
 			t.Fatalf("accepted commit %q that commitRe rejects", got.Commit)

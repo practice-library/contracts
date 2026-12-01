@@ -8,7 +8,7 @@ permissions: {}
 jobs:
   analyze:
     runs-on: ubuntu-24.04
-    timeout-minutes: 30 # E16 source: bounds the job, decides nothing; paper PUBFRONT-REL-1 v1b section 4 (the tools' interfaces row)
+    timeout-minutes: 30 # HARDCODED: job bound set by the workflow author, no paper or repository source; issue practice-library/contracts#21
     permissions:
       contents: read
       security-events: write
@@ -27,5 +27,5 @@ jobs:
       - uses: github/codeql-action/init@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5, E16 source: paper PUBFRONT-REL-1 v1b section 2(a)
         with:
           languages: go
-          build-mode: autobuild # E16 source: the action's own input and value for a Go build, paper PUBFRONT-REL-1 v1b section 4 (GitHub's workflow keys row)
+          build-mode: autobuild # E16 source: codeql-action init's own input for a Go build, not a paper literal
       - uses: github/codeql-action/analyze@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5, E16 source: paper PUBFRONT-REL-1 v1b section 2(a)
