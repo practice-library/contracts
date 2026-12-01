@@ -7,7 +7,7 @@ permissions:
 jobs:
   release:
     runs-on: ubuntu-24.04
-    timeout-minutes: 15
+    timeout-minutes: 15 # E16 source: bounds the job, decides nothing; paper PUBFRONT-REL-1 v1b section 4 (the tools' interfaces row)
     permissions:
       contents: write
       id-token: write
@@ -28,6 +28,7 @@ jobs:
         env:
           RELEASE_TOKEN: ${{ github.token }}
           BUNDLE: ${{ steps.attest.outputs.bundle-path }}
+          # E16 source: paper PUBFRONT-REL-1 v1b section 2(a), releases endpoint with the repository taken from the github.repository expression
           API: ${{ github.api_url }}/repos/${{ github.repository }}
         run: |
           # steps.attest.outputs.bundle-path is the attestation bundle, attached as .intoto.jsonl

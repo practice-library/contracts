@@ -8,23 +8,24 @@ permissions: {}
 jobs:
   analyze:
     runs-on: ubuntu-24.04
-    timeout-minutes: 30
+    timeout-minutes: 30 # E16 source: bounds the job, decides nothing; paper PUBFRONT-REL-1 v1b section 4 (the tools' interfaces row)
     permissions:
       contents: read
       security-events: write
     env:
+      # E16 source: gate.yml env of job go; paper PUBFRONT-REL-1 v1b section 4 (GOTOOLCHAIN=local, GOWORK=off)
       GOTOOLCHAIN: local
       GOWORK: "off"
     steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1, E16 source: paper PUBFRONT-REL-1 v1a section 2(a)
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1, E16 source: paper PUBFRONT-REL-1 v1b section 2(a)
         with:
           persist-credentials: false
-      - uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e # v7.0.0, E16 source: paper PUBFRONT-REL-1 v1a section 2(a)
+      - uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e # v7.0.0, E16 source: the pin gate.yml line 72 already holds, not a paper 2(a) literal
         with:
           go-version-file: go.mod
           cache: false
-      - uses: github/codeql-action/init@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5, E16 source: paper PUBFRONT-REL-1 v1a section 2(a)
+      - uses: github/codeql-action/init@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5, E16 source: paper PUBFRONT-REL-1 v1b section 2(a)
         with:
           languages: go
-          build-mode: autobuild
-      - uses: github/codeql-action/analyze@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5, E16 source: paper PUBFRONT-REL-1 v1a section 2(a)
+          build-mode: autobuild # E16 source: the action's own input and value for a Go build, paper PUBFRONT-REL-1 v1b section 4 (GitHub's workflow keys row)
+      - uses: github/codeql-action/analyze@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5, E16 source: paper PUBFRONT-REL-1 v1b section 2(a)
