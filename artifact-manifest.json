@@ -17,6 +17,10 @@
       "sha256": "8eb30a4f9d19075c0c5e7ba8036a4876af5bfd74718b00cf89d34e3b5c005e96"
     },
     {
+      "path": ".github/dependabot.yml",
+      "sha256": "c6c9fcf02b216a47be24964b67cf8bde779cc853caf2a5508efce092ebc257a6"
+    },
+    {
       "path": ".github/pull_request_template.md",
       "sha256": "620cd278bb3d06b7c729f75accdce62a1671b874656762eee8dde4a1e59cd448"
     },
@@ -26,7 +30,7 @@
     },
     {
       "path": ".github/workflows/gate.yml",
-      "sha256": "a4f9e8e9b274f218fddb2d5d2c957a2969302d49207513b486772c2d3e144357"
+      "sha256": "b30d778b6e4c7b68af0a1423a48ad705272aaa441faaea4ccbd31a12a3b3b70a"
     },
     {
       "path": "AGENTS.md",
@@ -34,7 +38,7 @@
     },
     {
       "path": "CHANGELOG.md",
-      "sha256": "a8988e5b3a8aad3d3372dd926bce4dd68bf608ba0d0bb57e30abe7c77b53087b"
+      "sha256": "ca2aa675ef48fc2ed07e0a962d447211525498f5c98216006a8ab175f6072a91"
     },
     {
       "path": "LICENSE",
@@ -50,15 +54,15 @@
     },
     {
       "path": "go.mod",
-      "sha256": "70cc16c5a72645a9bc674c5d4e36bdeaf81dbddb205f01f35ed5ab54924e6e1d"
+      "sha256": "c8dcae66570f8cafdf212c5e9afca832427eedd736f3e6ccc5e743a7af4edd6d"
     },
     {
       "path": "go.sum",
-      "sha256": "190d9eb7b0bf958a72cdfa38e70887ba644442b0389537f21fcf5eff3daf325f"
+      "sha256": "d88e1b1daf9d633f71f4600ade3ec1e87b1b971bc9d66076be055a74efcd018a"
     },
     {
       "path": "inventory.json",
-      "sha256": "2990d77de59f1c751706b129a8b0880938b528fa94c83810b5379e0c0959b2d3"
+      "sha256": "66489b25187d5c80bbb6e91451dc66d6ce022e2819397ae5265f8923b601542d"
     },
     {
       "path": "pieces/contract-commons-at-report/README.md",
@@ -494,7 +498,7 @@
     },
     {
       "path": "pieces/lib-at-core/piece.json",
-      "sha256": "325cac23d958483fc70742c4acf70e8f09ae1ec61e247e406b75e9e3a5dc64ff"
+      "sha256": "b380d777700b75f340a566d0a32f44358dedbb375350e11cb7b09818fcf0907d"
     },
     {
       "path": "pieces/lib-at-core/src/args.go",
