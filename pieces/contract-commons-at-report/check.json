@@ -1,0 +1,330 @@
+[
+  {
+    "schema": "schemas/at-report.schema.json",
+    "instances": "cases/at-report/$ref-fail.json",
+    "expect": "fail",
+    "resolve": "schemas/codes.schema.json"
+  },
+  {
+    "schema": "schemas/at-report.schema.json",
+    "instances": "cases/at-report/$ref-pass.json",
+    "expect": "pass",
+    "resolve": "schemas/codes.schema.json"
+  },
+  {
+    "schema": "schemas/at-report.schema.json",
+    "instances": "cases/at-report/additionalProperties-fail.json",
+    "expect": "fail",
+    "resolve": "schemas/codes.schema.json"
+  },
+  {
+    "schema": "schemas/at-report.schema.json",
+    "instances": "cases/at-report/additionalProperties-pass.json",
+    "expect": "pass",
+    "resolve": "schemas/codes.schema.json"
+  },
+  {
+    "schema": "schemas/at-report.schema.json",
+    "instances": "cases/at-report/anyOf-fail.json",
+    "expect": "fail",
+    "resolve": "schemas/codes.schema.json"
+  },
+  {
+    "schema": "schemas/at-report.schema.json",
+    "instances": "cases/at-report/anyOf-pass.json",
+    "expect": "pass",
+    "resolve": "schemas/codes.schema.json"
+  },
+  {
+    "schema": "schemas/at-report.schema.json",
+    "instances": "cases/at-report/dependentRequired-fail.json",
+    "expect": "fail",
+    "resolve": "schemas/codes.schema.json"
+  },
+  {
+    "schema": "schemas/at-report.schema.json",
+    "instances": "cases/at-report/dependentRequired-pass.json",
+    "expect": "pass",
+    "resolve": "schemas/codes.schema.json"
+  },
+  {
+    "schema": "schemas/at-report.schema.json",
+    "instances": "cases/at-report/else-fail.json",
+    "expect": "fail",
+    "resolve": "schemas/codes.schema.json"
+  },
+  {
+    "schema": "schemas/at-report.schema.json",
+    "instances": "cases/at-report/else-pass.json",
+    "expect": "pass",
+    "resolve": "schemas/codes.schema.json"
+  },
+  {
+    "schema": "schemas/at-report.schema.json",
+    "instances": "cases/at-report/else-status-fail-null-code-pass.json",
+    "expect": "pass",
+    "resolve": "schemas/codes.schema.json"
+  },
+  {
+    "schema": "schemas/at-report.schema.json",
+    "instances": "cases/at-report/else-status-fail-with-code-pass.json",
+    "expect": "pass",
+    "resolve": "schemas/codes.schema.json"
+  },
+  {
+    "schema": "schemas/at-report.schema.json",
+    "instances": "cases/at-report/enum-fail.json",
+    "expect": "fail",
+    "resolve": "schemas/codes.schema.json"
+  },
+  {
+    "schema": "schemas/at-report.schema.json",
+    "instances": "cases/at-report/enum-not-run-pass.json",
+    "expect": "pass",
+    "resolve": "schemas/codes.schema.json"
+  },
+  {
+    "schema": "schemas/at-report.schema.json",
+    "instances": "cases/at-report/enum-pass.json",
+    "expect": "pass",
+    "resolve": "schemas/codes.schema.json"
+  },
+  {
+    "schema": "schemas/at-report.schema.json",
+    "instances": "cases/at-report/if-fail.json",
+    "expect": "fail",
+    "resolve": "schemas/codes.schema.json"
+  },
+  {
+    "schema": "schemas/at-report.schema.json",
+    "instances": "cases/at-report/if-pass.json",
+    "expect": "pass",
+    "resolve": "schemas/codes.schema.json"
+  },
+  {
+    "schema": "schemas/at-report.schema.json",
+    "instances": "cases/at-report/items-fail.json",
+    "expect": "fail",
+    "resolve": "schemas/codes.schema.json"
+  },
+  {
+    "schema": "schemas/at-report.schema.json",
+    "instances": "cases/at-report/items-pass.json",
+    "expect": "pass",
+    "resolve": "schemas/codes.schema.json"
+  },
+  {
+    "schema": "schemas/at-report.schema.json",
+    "instances": "cases/at-report/minItems-fail.json",
+    "expect": "fail",
+    "resolve": "schemas/codes.schema.json"
+  },
+  {
+    "schema": "schemas/at-report.schema.json",
+    "instances": "cases/at-report/minItems-pass.json",
+    "expect": "pass",
+    "resolve": "schemas/codes.schema.json"
+  },
+  {
+    "schema": "schemas/at-report.schema.json",
+    "instances": "cases/at-report/minLength-fail.json",
+    "expect": "fail",
+    "resolve": "schemas/codes.schema.json"
+  },
+  {
+    "schema": "schemas/at-report.schema.json",
+    "instances": "cases/at-report/minLength-pass.json",
+    "expect": "pass",
+    "resolve": "schemas/codes.schema.json"
+  },
+  {
+    "schema": "schemas/at-report.schema.json",
+    "instances": "cases/at-report/minimum-counts-negative-fail.json",
+    "expect": "fail",
+    "resolve": "schemas/codes.schema.json"
+  },
+  {
+    "schema": "schemas/at-report.schema.json",
+    "instances": "cases/at-report/minimum-fail.json",
+    "expect": "fail",
+    "resolve": "schemas/codes.schema.json"
+  },
+  {
+    "schema": "schemas/at-report.schema.json",
+    "instances": "cases/at-report/minimum-pass.json",
+    "expect": "pass",
+    "resolve": "schemas/codes.schema.json"
+  },
+  {
+    "schema": "schemas/at-report.schema.json",
+    "instances": "cases/at-report/pattern-at-out-of-range-fail.json",
+    "expect": "fail",
+    "resolve": "schemas/codes.schema.json"
+  },
+  {
+    "schema": "schemas/at-report.schema.json",
+    "instances": "cases/at-report/pattern-commit-uppercase-fail.json",
+    "expect": "fail",
+    "resolve": "schemas/codes.schema.json"
+  },
+  {
+    "schema": "schemas/at-report.schema.json",
+    "instances": "cases/at-report/pattern-fail.json",
+    "expect": "fail",
+    "resolve": "schemas/codes.schema.json"
+  },
+  {
+    "schema": "schemas/at-report.schema.json",
+    "instances": "cases/at-report/pattern-pass.json",
+    "expect": "pass",
+    "resolve": "schemas/codes.schema.json"
+  },
+  {
+    "schema": "schemas/at-report.schema.json",
+    "instances": "cases/at-report/properties-fail.json",
+    "expect": "fail",
+    "resolve": "schemas/codes.schema.json"
+  },
+  {
+    "schema": "schemas/at-report.schema.json",
+    "instances": "cases/at-report/properties-pass.json",
+    "expect": "pass",
+    "resolve": "schemas/codes.schema.json"
+  },
+  {
+    "schema": "schemas/at-report.schema.json",
+    "instances": "cases/at-report/required-fail.json",
+    "expect": "fail",
+    "resolve": "schemas/codes.schema.json"
+  },
+  {
+    "schema": "schemas/at-report.schema.json",
+    "instances": "cases/at-report/required-pass.json",
+    "expect": "pass",
+    "resolve": "schemas/codes.schema.json"
+  },
+  {
+    "schema": "schemas/at-report.schema.json",
+    "instances": "cases/at-report/then-fail.json",
+    "expect": "fail",
+    "resolve": "schemas/codes.schema.json"
+  },
+  {
+    "schema": "schemas/at-report.schema.json",
+    "instances": "cases/at-report/then-pass.json",
+    "expect": "pass",
+    "resolve": "schemas/codes.schema.json"
+  },
+  {
+    "schema": "schemas/at-report.schema.json",
+    "instances": "cases/at-report/type-fail.json",
+    "expect": "fail",
+    "resolve": "schemas/codes.schema.json"
+  },
+  {
+    "schema": "schemas/at-report.schema.json",
+    "instances": "cases/at-report/type-pass.json",
+    "expect": "pass",
+    "resolve": "schemas/codes.schema.json"
+  },
+  {
+    "schema": "schemas/codes.schema.json",
+    "instances": "cases/codes/$ref-fail.json",
+    "expect": "fail"
+  },
+  {
+    "schema": "schemas/codes.schema.json",
+    "instances": "cases/codes/$ref-pass.json",
+    "expect": "pass"
+  },
+  {
+    "schema": "schemas/codes.schema.json",
+    "instances": "cases/codes/additionalProperties-fail.json",
+    "expect": "fail"
+  },
+  {
+    "schema": "schemas/codes.schema.json",
+    "instances": "cases/codes/additionalProperties-pass.json",
+    "expect": "pass"
+  },
+  {
+    "schema": "schemas/codes.schema.json",
+    "instances": "cases/codes/anyOf-fail.json",
+    "expect": "fail"
+  },
+  {
+    "schema": "schemas/codes.schema.json",
+    "instances": "cases/codes/anyOf-pass.json",
+    "expect": "pass"
+  },
+  {
+    "schema": "schemas/codes.schema.json",
+    "instances": "cases/codes/enum-exit-two-fail.json",
+    "expect": "fail"
+  },
+  {
+    "schema": "schemas/codes.schema.json",
+    "instances": "cases/codes/enum-fail.json",
+    "expect": "fail"
+  },
+  {
+    "schema": "schemas/codes.schema.json",
+    "instances": "cases/codes/enum-pass.json",
+    "expect": "pass"
+  },
+  {
+    "schema": "schemas/codes.schema.json",
+    "instances": "cases/codes/if-exit-one-null-code-pass.json",
+    "expect": "pass"
+  },
+  {
+    "schema": "schemas/codes.schema.json",
+    "instances": "cases/codes/if-fail.json",
+    "expect": "fail"
+  },
+  {
+    "schema": "schemas/codes.schema.json",
+    "instances": "cases/codes/if-pass.json",
+    "expect": "pass"
+  },
+  {
+    "schema": "schemas/codes.schema.json",
+    "instances": "cases/codes/properties-fail.json",
+    "expect": "fail"
+  },
+  {
+    "schema": "schemas/codes.schema.json",
+    "instances": "cases/codes/properties-pass.json",
+    "expect": "pass"
+  },
+  {
+    "schema": "schemas/codes.schema.json",
+    "instances": "cases/codes/required-fail.json",
+    "expect": "fail"
+  },
+  {
+    "schema": "schemas/codes.schema.json",
+    "instances": "cases/codes/required-pass.json",
+    "expect": "pass"
+  },
+  {
+    "schema": "schemas/codes.schema.json",
+    "instances": "cases/codes/then-fail.json",
+    "expect": "fail"
+  },
+  {
+    "schema": "schemas/codes.schema.json",
+    "instances": "cases/codes/then-pass.json",
+    "expect": "pass"
+  },
+  {
+    "schema": "schemas/codes.schema.json",
+    "instances": "cases/codes/type-fail.json",
+    "expect": "fail"
+  },
+  {
+    "schema": "schemas/codes.schema.json",
+    "instances": "cases/codes/type-pass.json",
+    "expect": "pass"
+  }
+]

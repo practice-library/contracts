@@ -31,7 +31,7 @@ jobs:
     with:
       guard: release-note
       watch: '["pieces/"]'
-      changelog: CHANGES.md
+      changelog: CHANGELOG.md
   schema-loosening:
     permissions:
       contents: read
@@ -65,6 +65,7 @@ jobs:
       GOVCS: "*:off"
       GOTOOLCHAIN: local
       GOWORK: "off"
+      COVER_FLOOR: 90
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -98,15 +99,45 @@ jobs:
           go build ./...
           go vet ./...
           git diff --exit-code -- go.mod go.sum
-      - name: Test
+      - name: Format check
+        run: |
+          unformatted="$(gofmt -l .)" || exit 1
+          if [ -n "$unformatted" ]; then echo "not gofmt-formatted:"; echo "$unformatted"; exit 1; fi
+      - name: Test with a coverage floor
         run: |
           pkgs="$(go list ./...)" || exit 1
           if [ -z "$pkgs" ]; then exit 0; fi
-          go test ./...
+          out="$RUNNER_TEMP/cover.txt"
+          go test -cover ./... | tee "$out"
+          want="$(printf '%s\n' "$pkgs" | wc -l | tr -d ' ')"
+          got="$(grep -c 'coverage: [0-9.]*% of statements' "$out" || true)"
+          if [ "$got" != "$want" ]; then echo "coverage printed for $got of $want packages"; exit 1; fi
+          sed -n 's/.*coverage: \([0-9.]*\)% of statements.*/\1/p' "$out" | while read -r c; do
+            awk -v c="$c" -v f="$COVER_FLOOR" 'BEGIN { exit !(c + 0 >= f + 0) }' || { echo "coverage $c is below the floor $COVER_FLOOR"; exit 1; }
+          done
           git diff --exit-code -- go.mod go.sum
+  discover:
+    uses: practice-library/.github/.github/workflows/discover.yml@fa14c82916585c4e3357985a0433e60123f3b91d # v3.1.0
+    with:
+      check: schema-check
+  schema-check:
+    needs: [discover]
+    strategy:
+      fail-fast: false
+      matrix:
+        include: ${{ fromJSON(needs.discover.outputs.targets) }}
+    uses: practice-library/.github/.github/workflows/schema-check.yml@fa14c82916585c4e3357985a0433e60123f3b91d # v3.1.0
+    with:
+      schema: ${{ matrix.schema }}
+      instances: ${{ matrix.instances }}
+      resolve: ${{ matrix.resolve }}
+      expect: ${{ matrix.expect }}
+      each: ${{ matrix.each }}
+      mode: ${{ matrix.mode }}
+      resolve-ids: ${{ matrix.resolve-ids }}
   gate:
     if: always()
-    needs: ["leak-scan","denylist","removed-paths","release-note","schema-loosening","size","go"]
+    needs: ["leak-scan","denylist","removed-paths","release-note","schema-loosening","size","go","discover","schema-check"]
     uses: practice-library/.github/.github/workflows/gate.yml@fa14c82916585c4e3357985a0433e60123f3b91d # v3.1.0
     with:
       needs: ${{ toJSON(needs) }}
