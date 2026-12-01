@@ -65,6 +65,7 @@ jobs:
       GOVCS: "*:off"
       GOTOOLCHAIN: local
       GOWORK: "off"
+      # E16 source: coverage floor, at least 90 and at most the lowest package coverage (93 today); named-literal issue #17
       COVER_FLOOR: 90
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
