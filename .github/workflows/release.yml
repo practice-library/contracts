@@ -13,7 +13,7 @@ jobs:
       id-token: write
       attestations: write
     steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1, E16 source: paper PUBFRONT-REL-1 v1a section 2(a)
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1, E16 source: paper PUBFRONT-REL-1 v1b section 2(a)
         with:
           persist-credentials: false
       - name: Build the release archive from the tag
@@ -21,14 +21,22 @@ jobs:
           mkdir dist
           git archive --format=tar.gz --prefix="contracts-${GITHUB_REF_NAME}/" -o "dist/contracts-${GITHUB_REF_NAME}.tar.gz" "${GITHUB_REF_NAME}"
       - id: attest
-        uses: actions/attest-build-provenance@4d101475d8b20a2381f78447822ac1eab6504dd8 # v4.2.2, E16 source: paper PUBFRONT-REL-1 v1a section 2(a)
+        uses: actions/attest-build-provenance@4d101475d8b20a2381f78447822ac1eab6504dd8 # v4.2.2, E16 source: paper PUBFRONT-REL-1 v1b section 2(a)
         with:
           subject-path: dist/*.tar.gz
-      - name: Create the release with the archive and its provenance bundle
+      - name: Create the release and attach the archive and its provenance bundle
         env:
-          GH_TOKEN: ${{ github.token }}
+          RELEASE_TOKEN: ${{ github.token }}
           BUNDLE: ${{ steps.attest.outputs.bundle-path }}
+          API: ${{ github.api_url }}/repos/${{ github.repository }}
         run: |
           # steps.attest.outputs.bundle-path is the attestation bundle, attached as .intoto.jsonl
+          # E16 source: paper PUBFRONT-REL-1 v1b section 1 item 5 (create through the REST releases endpoint, upload to the upload_url it returns)
+          set -euo pipefail
           cp "$BUNDLE" provenance.intoto.jsonl
-          gh release create "${GITHUB_REF_NAME}" dist/*.tar.gz provenance.intoto.jsonl --verify-tag --title "${GITHUB_REF_NAME}" --notes "Release ${GITHUB_REF_NAME}"
+          body=$(jq -n --arg t "${GITHUB_REF_NAME}" '{tag_name: $t, name: $t, body: ("Release " + $t)}')
+          created=$(curl -sS --fail-with-body -X POST -H "Authorization: Bearer $RELEASE_TOKEN" -H "Accept: application/vnd.github+json" -d "$body" "${API}/releases")
+          upload_url=$(printf '%s' "$created" | jq -r '.upload_url' | sed 's/{.*//')
+          for f in dist/*.tar.gz provenance.intoto.jsonl; do
+            curl -sS --fail-with-body -X POST -H "Authorization: Bearer $RELEASE_TOKEN" -H "Accept: application/vnd.github+json" -H "Content-Type: application/octet-stream" --data-binary @"$f" "${upload_url}?name=$(basename "$f")"
+          done

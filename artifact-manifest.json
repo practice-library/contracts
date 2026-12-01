@@ -5,8 +5,20 @@
       "sha256": "49249db07c25228412d64abc5cb64614155b8bebbacae172409c33ef8b35346e"
     },
     {
+      "path": ".github/ISSUE_TEMPLATE/bug.md",
+      "sha256": "c16f18b122414150b9c8dd47f8552e5470b629271dc6174da4115efa79f02837"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/change.md",
+      "sha256": "08c704aa87a2919697616779a03cc6245afb4ccdd2fea7d5d70665f801c371da"
+    },
+    {
       "path": ".github/denylist.json",
       "sha256": "8eb30a4f9d19075c0c5e7ba8036a4876af5bfd74718b00cf89d34e3b5c005e96"
+    },
+    {
+      "path": ".github/pull_request_template.md",
+      "sha256": "620cd278bb3d06b7c729f75accdce62a1671b874656762eee8dde4a1e59cd448"
     },
     {
       "path": ".github/required-checks.json",
@@ -22,7 +34,7 @@
     },
     {
       "path": ".github/workflows/release.yml",
-      "sha256": "055150dc40c2631d2c3a8468e1eec854c32ebbe0bb123249b00393e0db5dd539"
+      "sha256": "dfad08da6c19c04dd8866158c50c4d1fe6c8ff4e565e30ec0a4fbb78d47dc6ac"
     },
     {
       "path": "AGENTS.md",
