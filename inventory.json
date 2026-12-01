@@ -48,8 +48,8 @@
           {
             "name": "golang.org/x/text",
             "path": "vendor/golang.org/x/text",
-            "sha256": "b9814897e0e09cd576a7a013f066c7db537a3d538d2e0f60f0caee9bc1b3f4af",
-            "version": "v0.14.0"
+            "sha256": "e63f35daaae749d0ffff97a295ad8f4837a662938a46b7a87f18a88e85a5cbf9",
+            "version": "v0.41.0"
           }
         ],
         "tier": 1
