@@ -104,9 +104,30 @@ jobs:
           if [ -z "$pkgs" ]; then exit 0; fi
           go test ./...
           git diff --exit-code -- go.mod go.sum
+  discover:
+    # E16 source: the same pin as the other shared-workflow jobs in this file
+    uses: practice-library/.github/.github/workflows/discover.yml@fa14c82916585c4e3357985a0433e60123f3b91d # v3.1.0
+    with:
+      check: schema-check
+  schema-check:
+    needs: [discover]
+    strategy:
+      fail-fast: false
+      matrix:
+        include: ${{ fromJSON(needs.discover.outputs.targets) }}
+    # E16 source: the same pin as the other shared-workflow jobs in this file
+    uses: practice-library/.github/.github/workflows/schema-check.yml@fa14c82916585c4e3357985a0433e60123f3b91d # v3.1.0
+    with:
+      schema: ${{ matrix.schema }}
+      instances: ${{ matrix.instances }}
+      resolve: ${{ matrix.resolve }}
+      expect: ${{ matrix.expect }}
+      each: ${{ matrix.each }}
+      mode: ${{ matrix.mode }}
+      resolve-ids: ${{ matrix.resolve-ids }}
   gate:
     if: always()
-    needs: ["leak-scan","denylist","removed-paths","release-note","schema-loosening","size","go"]
+    needs: ["leak-scan","denylist","removed-paths","release-note","schema-loosening","size","go","discover","schema-check"]
     uses: practice-library/.github/.github/workflows/gate.yml@fa14c82916585c4e3357985a0433e60123f3b91d # v3.1.0
     with:
       needs: ${{ toJSON(needs) }}

@@ -1,0 +1,211 @@
+[
+  {
+    "schema": "schemas/inventory.schema.json",
+    "instances": "cases/inventory/$ref-fail.json",
+    "expect": "fail",
+    "resolve": "schemas/piece.schema.json"
+  },
+  {
+    "schema": "schemas/inventory.schema.json",
+    "instances": "cases/inventory/$ref-pass.json",
+    "expect": "pass",
+    "resolve": "schemas/piece.schema.json"
+  },
+  {
+    "schema": "schemas/inventory.schema.json",
+    "instances": "cases/inventory/additionalProperties-fail.json",
+    "expect": "fail",
+    "resolve": "schemas/piece.schema.json"
+  },
+  {
+    "schema": "schemas/inventory.schema.json",
+    "instances": "cases/inventory/additionalProperties-pass.json",
+    "expect": "pass",
+    "resolve": "schemas/piece.schema.json"
+  },
+  {
+    "schema": "schemas/inventory.schema.json",
+    "instances": "cases/inventory/items-fail.json",
+    "expect": "fail",
+    "resolve": "schemas/piece.schema.json"
+  },
+  {
+    "schema": "schemas/inventory.schema.json",
+    "instances": "cases/inventory/items-pass.json",
+    "expect": "pass",
+    "resolve": "schemas/piece.schema.json"
+  },
+  {
+    "schema": "schemas/inventory.schema.json",
+    "instances": "cases/inventory/pattern-fail.json",
+    "expect": "fail",
+    "resolve": "schemas/piece.schema.json"
+  },
+  {
+    "schema": "schemas/inventory.schema.json",
+    "instances": "cases/inventory/pattern-pass.json",
+    "expect": "pass",
+    "resolve": "schemas/piece.schema.json"
+  },
+  {
+    "schema": "schemas/inventory.schema.json",
+    "instances": "cases/inventory/properties-fail.json",
+    "expect": "fail",
+    "resolve": "schemas/piece.schema.json"
+  },
+  {
+    "schema": "schemas/inventory.schema.json",
+    "instances": "cases/inventory/properties-pass.json",
+    "expect": "pass",
+    "resolve": "schemas/piece.schema.json"
+  },
+  {
+    "schema": "schemas/inventory.schema.json",
+    "instances": "cases/inventory/required-fail.json",
+    "expect": "fail",
+    "resolve": "schemas/piece.schema.json"
+  },
+  {
+    "schema": "schemas/inventory.schema.json",
+    "instances": "cases/inventory/required-pass.json",
+    "expect": "pass",
+    "resolve": "schemas/piece.schema.json"
+  },
+  {
+    "schema": "schemas/inventory.schema.json",
+    "instances": "cases/inventory/type-fail.json",
+    "expect": "fail",
+    "resolve": "schemas/piece.schema.json"
+  },
+  {
+    "schema": "schemas/inventory.schema.json",
+    "instances": "cases/inventory/type-pass.json",
+    "expect": "pass",
+    "resolve": "schemas/piece.schema.json"
+  },
+  {
+    "schema": "schemas/piece.schema.json",
+    "instances": "cases/piece/additionalProperties-fail.json",
+    "expect": "fail"
+  },
+  {
+    "schema": "schemas/piece.schema.json",
+    "instances": "cases/piece/additionalProperties-pass.json",
+    "expect": "pass"
+  },
+  {
+    "schema": "schemas/piece.schema.json",
+    "instances": "cases/piece/enum-fail.json",
+    "expect": "fail"
+  },
+  {
+    "schema": "schemas/piece.schema.json",
+    "instances": "cases/piece/enum-pass.json",
+    "expect": "pass"
+  },
+  {
+    "schema": "schemas/piece.schema.json",
+    "instances": "cases/piece/items-fail.json",
+    "expect": "fail"
+  },
+  {
+    "schema": "schemas/piece.schema.json",
+    "instances": "cases/piece/items-pass.json",
+    "expect": "pass"
+  },
+  {
+    "schema": "schemas/piece.schema.json",
+    "instances": "cases/piece/minimum-fail.json",
+    "expect": "fail"
+  },
+  {
+    "schema": "schemas/piece.schema.json",
+    "instances": "cases/piece/minimum-pass.json",
+    "expect": "pass"
+  },
+  {
+    "schema": "schemas/piece.schema.json",
+    "instances": "cases/piece/pattern-fail.json",
+    "expect": "fail"
+  },
+  {
+    "schema": "schemas/piece.schema.json",
+    "instances": "cases/piece/pattern-implements-path-fail.json",
+    "expect": "fail"
+  },
+  {
+    "schema": "schemas/piece.schema.json",
+    "instances": "cases/piece/pattern-pass.json",
+    "expect": "pass"
+  },
+  {
+    "schema": "schemas/piece.schema.json",
+    "instances": "cases/piece/pattern-prerelease-leading-zero-fail.json",
+    "expect": "fail"
+  },
+  {
+    "schema": "schemas/piece.schema.json",
+    "instances": "cases/piece/pattern-pseudo-version-pass.json",
+    "expect": "pass"
+  },
+  {
+    "schema": "schemas/piece.schema.json",
+    "instances": "cases/piece/pattern-urn-leading-zero-fail.json",
+    "expect": "fail"
+  },
+  {
+    "schema": "schemas/piece.schema.json",
+    "instances": "cases/piece/pattern-vendor-escape-fail.json",
+    "expect": "fail"
+  },
+  {
+    "schema": "schemas/piece.schema.json",
+    "instances": "cases/piece/pattern-version-range-fail.json",
+    "expect": "fail"
+  },
+  {
+    "schema": "schemas/piece.schema.json",
+    "instances": "cases/piece/properties-fail.json",
+    "expect": "fail"
+  },
+  {
+    "schema": "schemas/piece.schema.json",
+    "instances": "cases/piece/properties-pass.json",
+    "expect": "pass"
+  },
+  {
+    "schema": "schemas/piece.schema.json",
+    "instances": "cases/piece/required-fail.json",
+    "expect": "fail"
+  },
+  {
+    "schema": "schemas/piece.schema.json",
+    "instances": "cases/piece/required-pass.json",
+    "expect": "pass"
+  },
+  {
+    "schema": "schemas/piece.schema.json",
+    "instances": "cases/piece/type-fail.json",
+    "expect": "fail"
+  },
+  {
+    "schema": "schemas/piece.schema.json",
+    "instances": "cases/piece/type-pass.json",
+    "expect": "pass"
+  },
+  {
+    "schema": "schemas/piece.schema.json",
+    "instances": "cases/piece/uniqueItems-fail.json",
+    "expect": "fail"
+  },
+  {
+    "schema": "schemas/piece.schema.json",
+    "instances": "cases/piece/uniqueItems-pass.json",
+    "expect": "pass"
+  },
+  {
+    "schema": "schemas/piece.schema.json",
+    "instances": "cases/piece/uniqueItems-third-party-fail.json",
+    "expect": "fail"
+  }
+]
