@@ -9,4 +9,4 @@
 - #5 .github: re-export the denylist (piece.json exemption)
 - #6 lib-at-inventory: inventory build and check, affected pieces (W0 PR 3b, part 1)
 - #8 contracts: pull request and issue templates
-- Dependency updates, a changelog, a format check, a coverage floor and per-piece schema checks in CI; golang.org/x/text moves to v0.41.0.
+- Dependency updates, a changelog, a format check and a coverage floor in CI; golang.org/x/text moves to v0.41.0.

@@ -38,7 +38,7 @@
     },
     {
       "path": "CHANGELOG.md",
-      "sha256": "d155a70fb4338c2ef0fcdb43d88e22c320163176c5f6871a481bfd310f78349a"
+      "sha256": "ca2aa675ef48fc2ed07e0a962d447211525498f5c98216006a8ab175f6072a91"
     },
     {
       "path": "LICENSE",
@@ -47,6 +47,10 @@
     {
       "path": "README.md",
       "sha256": "361a69cb487f4763d4550a6badb812ee9632bae30f9ee2a72c59eea384eec313"
+    },
+    {
+      "path": "SECURITY.md",
+      "sha256": "097cf0e17b5d90b30a28da1590c6561de14fd6b92d1b3ce22848dd7a9acb6af0"
     },
     {
       "path": "go.mod",
