@@ -14,7 +14,7 @@
     },
     {
       "path": ".github/workflows/codeql.yml",
-      "sha256": "8a3713ceb251941a609d33fb7388b2d36d22970b5e8cf624f48c6bdd5acee4b0"
+      "sha256": "61e8e4e75012cf8291983c393ec6be299285c89cf9ce1aed2fe01203cca768ba"
     },
     {
       "path": ".github/workflows/gate.yml",
@@ -22,7 +22,7 @@
     },
     {
       "path": ".github/workflows/release.yml",
-      "sha256": "37d630e0b2a76354d30da0f097775f5209f356e7edd4022bc0c42e6a831a61c2"
+      "sha256": "055150dc40c2631d2c3a8468e1eec854c32ebbe0bb123249b00393e0db5dd539"
     },
     {
       "path": "AGENTS.md",
