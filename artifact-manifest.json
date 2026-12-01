@@ -30,7 +30,7 @@
     },
     {
       "path": ".github/workflows/codeql.yml",
-      "sha256": "732a30f39ef9545dc62723a1a1f076db4f8ddc31c2a62ba5a3ed01710d6b5bee"
+      "sha256": "36f6c93d046f49f9f903078badc11c7a711a8fade42cf73655390d9e6e009b76"
     },
     {
       "path": ".github/workflows/gate.yml",
