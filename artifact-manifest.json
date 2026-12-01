@@ -30,7 +30,7 @@
     },
     {
       "path": ".github/workflows/gate.yml",
-      "sha256": "fff290dea70ff5295ddc4b2fcb8c1654e04ad6a8ac0d24d1bf72279c0cb6f6fd"
+      "sha256": "b2a30b02f72f86f99c0bf131efc272ee588e6fea4d88ea1e0d5fcc8510c4c6f0"
     },
     {
       "path": "AGENTS.md",

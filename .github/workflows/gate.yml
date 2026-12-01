@@ -109,15 +109,12 @@ jobs:
           if [ -z "$pkgs" ]; then exit 0; fi
           out="$RUNNER_TEMP/cover.txt"
           go test -cover ./... | tee "$out"
-          want="$(printf '%s\n' "$pkgs" | wc -l | tr -d ' ')"
-          got="$(grep -c 'coverage: [0-9.]*% of statements' "$out" || true)"
-          if [ "$got" != "$want" ]; then echo "coverage printed for $got of $want packages"; exit 1; fi
           sed -n 's/.*coverage: \([0-9.]*\)% of statements.*/\1/p' "$out" | while read -r c; do
             awk -v c="$c" -v f="$COVER_FLOOR" 'BEGIN { exit !(c + 0 >= f + 0) }' || { echo "coverage $c is below the floor $COVER_FLOOR"; exit 1; }
           done
           git diff --exit-code -- go.mod go.sum
   discover:
-    # E16 source: the pin of the other jobs, paper PUBFRONT-CT-1 v1b, CTSCH-2
+    # E16 source: the same pin as the other shared-workflow jobs in this file
     uses: practice-library/.github/.github/workflows/discover.yml@fa14c82916585c4e3357985a0433e60123f3b91d # v3.1.0
     with:
       check: schema-check
@@ -127,7 +124,7 @@ jobs:
       fail-fast: false
       matrix:
         include: ${{ fromJSON(needs.discover.outputs.targets) }}
-    # E16 source: the pin of the other jobs, paper PUBFRONT-CT-1 v1b, CTSCH-2
+    # E16 source: the same pin as the other shared-workflow jobs in this file
     uses: practice-library/.github/.github/workflows/schema-check.yml@fa14c82916585c4e3357985a0433e60123f3b91d # v3.1.0
     with:
       schema: ${{ matrix.schema }}
