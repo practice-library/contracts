@@ -26,7 +26,7 @@
     },
     {
       "path": ".github/required-checks.json",
-      "sha256": "fd94a73da7333f22a2fda067dfd17c5c31f23c606cc9d7f9864e9c76c381a483"
+      "sha256": "e0ea4a9651fad24b1f522abab83348c67609878691351c132a811f1888402c64"
     },
     {
       "path": ".github/workflows/codeql.yml",
@@ -34,7 +34,7 @@
     },
     {
       "path": ".github/workflows/gate.yml",
-      "sha256": "4d5660410f2f4a17fadf31b2433e8ea020b55db0e09ccf0b71943125b4d32cd8"
+      "sha256": "b30d778b6e4c7b68af0a1423a48ad705272aaa441faaea4ccbd31a12a3b3b70a"
     },
     {
       "path": ".github/workflows/release.yml",
@@ -309,6 +309,10 @@
       "sha256": "a7925ad1f99fcaca302674fc84256c6bb09d5806ce5f9ca6f8d49e809d41c1ff"
     },
     {
+      "path": "pieces/contract-commons-at-report/check.json",
+      "sha256": "7784542304b00c66385dd139ee110db8ab976f083bcfb30b58662b6c6dbd0e81"
+    },
+    {
       "path": "pieces/contract-commons-at-report/piece.json",
       "sha256": "6b0a9ca92444c4fccb25478c12825ef8c909e13dea6d5ea04f80f2542dd3f8d2"
     },
@@ -479,6 +483,10 @@
     {
       "path": "pieces/contract-commons-piece/cases/piece/uniqueItems-third-party-fail.json",
       "sha256": "7924454f211a90dc6565058fd1080abf2038d6c436821eb7215b43c2cd2181e2"
+    },
+    {
+      "path": "pieces/contract-commons-piece/check.json",
+      "sha256": "0b21a3655bb684538217c84d5f4cabcd89728d5650bce327357fe9008bf9bb98"
     },
     {
       "path": "pieces/contract-commons-piece/piece.json",
