@@ -8,7 +8,7 @@ permissions:
   contents: read
 jobs:
   leak-scan:
-    uses: practice-library/.github/.github/workflows/leak-scan.yml@fa14c82916585c4e3357985a0433e60123f3b91d # v3.1.0
+    uses: practice-library/.github/.github/workflows/leak-scan.yml@b5c28bd3e0a52349aa0add203ebcff993a2a1c7d # v4.0.1
   denylist:
     permissions:
       contents: read
