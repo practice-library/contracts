@@ -24,8 +24,8 @@ jobs:
         with:
           go-version-file: go.mod
           cache: false
-      - uses: github/codeql-action/init@819595899d1cfe1cc8699600736abce75d59edb3 # v4.39.6, E16 source: paper PUBFRONT-REL-1 v1b section 2(a)
+      - uses: github/codeql-action/init@536ab0cf61cdc964bbc218ac93b5274e7c297b2c # v4.39.7, E16 source: paper PUBFRONT-REL-1 v1b section 2(a)
         with:
           languages: go
           build-mode: autobuild # E16 source: codeql-action init's own input for a Go build, not a paper literal
-      - uses: github/codeql-action/analyze@819595899d1cfe1cc8699600736abce75d59edb3 # v4.39.6, E16 source: paper PUBFRONT-REL-1 v1b section 2(a)
+      - uses: github/codeql-action/analyze@536ab0cf61cdc964bbc218ac93b5274e7c297b2c # v4.39.7, E16 source: paper PUBFRONT-REL-1 v1b section 2(a)
