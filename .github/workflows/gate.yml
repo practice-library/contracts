@@ -13,21 +13,21 @@ jobs:
     permissions:
       contents: read
       pull-requests: read
-    uses: practice-library/.github/.github/workflows/guard.yml@fa14c82916585c4e3357985a0433e60123f3b91d # v3.1.0
+    uses: practice-library/.github/.github/workflows/guard.yml@b5c28bd3e0a52349aa0add203ebcff993a2a1c7d # v4.0.1
     with:
       guard: denylist
   removed-paths:
     permissions:
       contents: read
       pull-requests: read
-    uses: practice-library/.github/.github/workflows/guard.yml@fa14c82916585c4e3357985a0433e60123f3b91d # v3.1.0
+    uses: practice-library/.github/.github/workflows/guard.yml@b5c28bd3e0a52349aa0add203ebcff993a2a1c7d # v4.0.1
     with:
       guard: removed-paths
   release-note:
     permissions:
       contents: read
       pull-requests: read
-    uses: practice-library/.github/.github/workflows/guard.yml@fa14c82916585c4e3357985a0433e60123f3b91d # v3.1.0
+    uses: practice-library/.github/.github/workflows/guard.yml@b5c28bd3e0a52349aa0add203ebcff993a2a1c7d # v4.0.1
     with:
       guard: release-note
       watch: '["pieces/"]'
@@ -36,14 +36,14 @@ jobs:
     permissions:
       contents: read
       pull-requests: read
-    uses: practice-library/.github/.github/workflows/guard.yml@fa14c82916585c4e3357985a0433e60123f3b91d # v3.1.0
+    uses: practice-library/.github/.github/workflows/guard.yml@b5c28bd3e0a52349aa0add203ebcff993a2a1c7d # v4.0.1
     with:
       guard: schema-loosening
   size:
     permissions:
       contents: read
       pull-requests: read
-    uses: practice-library/.github/.github/workflows/guard.yml@fa14c82916585c4e3357985a0433e60123f3b91d # v3.1.0
+    uses: practice-library/.github/.github/workflows/guard.yml@b5c28bd3e0a52349aa0add203ebcff993a2a1c7d # v4.0.1
     with:
       guard: size
       size-fixtures: '["selftest/","examples/","counter-examples/","tests/fixtures/","vendor/","go.sum","inventory.json","cases/"]'
